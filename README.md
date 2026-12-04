@@ -18,6 +18,26 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **167,87
 
 ---
 
+<!-- START:BUSINESS_SUBCATEGORIES -->
+## Browse Finance, FinTech & Insurance by Business Sub-Category (10 Niche Guides)
+
+Jump straight to curated sub-industry MCP guides with real-world buyer prompts, read-only safety guidance, copy-paste configs, and matching software tables — also mirrored as static HTML docs at [lancasteragentic.github.io/finance-fintech/](https://lancasteragentic.github.io/finance-fintech/) and live at [https://universalmcp.app/category/finance-fintech-and-insurance](https://universalmcp.app/category/finance-fintech-and-insurance):
+
+| Business Sub-Category Guide | Matching Tools | HTML Docs Mirror |
+|---|---:|---|
+| **[Payment Gateways, Merchant Acquiring & Checkout](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/payment-processing-gateways-mcp-servers.md)** | 1,130 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/payment-processing-gateways/) |
+| **[Business Banking, Neobanks & Open Banking](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/business-banking-cards-mcp-servers.md)** | 335 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/business-banking-cards/) |
+| **[Insurance Agencies (AMS), Carriers & Claims](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/insurance-agency-ams-mcp-servers.md)** | 254 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/insurance-agency-ams/) |
+| **[Lending, Loan Servicing & Credit Underwriting](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/lending-underwriting-loans-mcp-servers.md)** | 372 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/lending-underwriting-loans/) |
+| **[Wealth Management, RIAs & Portfolio Accounting](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/wealth-advisory-ria-mcp-servers.md)** | 394 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/wealth-advisory-ria/) |
+| **[SaaS Subscription Billing & Usage Metering](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/billing-subscription-revops-mcp-servers.md)** | 67 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/billing-subscription-revops/) |
+| **[Fraud Prevention, KYC/KYB & AML Screening](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/fraud-kyc-aml-compliance-mcp-servers.md)** | 578 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/fraud-kyc-aml-compliance/) |
+| **[Mortgage Lending, Brokers & Origination (LOS)](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/mortgage-origination-pos-mcp-servers.md)** | 175 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/mortgage-origination-pos/) |
+| **[Cross-Border Payments, FX & Embedded Finance](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/treasury-fx-payments-mcp-servers.md)** | 254 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/treasury-fx-payments/) |
+| **[Digital Assets, Custody & On-Chain Analytics](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/industries/crypto-digital-assets-mcp-servers.md)** | 191 | [Docs Page](https://lancasteragentic.github.io/finance-fintech/crypto-digital-assets/) |
+
+<!-- END:BUSINESS_SUBCATEGORIES -->
+
 ## Featured Finance & FinTech Software Integrations
 
 | Software | Category | Description | Connect |

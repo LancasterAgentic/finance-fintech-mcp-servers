@@ -180,4 +180,4 @@ Powered by **[Universal MCP](https://universalmcp.app)** (**167,877** clean dedu
 - **Live Web Directory Category:** [Finance, FinTech & Insurance on universalmcp.app](https://universalmcp.app/category/finance-fintech-and-insurance)
 - **Static HTML Docs Mirror:** [lancasteragentic.github.io/finance-fintech/business-banking-cards/](https://lancasteragentic.github.io/finance-fintech/business-banking-cards/)
 - **Flagship Hub:** [LancasterAgentic/universalmcp](https://github.com/LancasterAgentic/universalmcp)
-- **Operator:** **Lancaster Agentic LLC** (`2021 Synergy Ln, Sarasota, FL 34240, USA`; `support@lancasteragentic.com`)
+- **Operator:** **Lancaster Agentic LLC** (`Sarasota, FL, USA`; `support@lancasteragentic.com`)

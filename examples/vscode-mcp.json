@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "universalmcp": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp"
+    },
+    "braintree": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/braintree"
+    },
+    "authorize-net": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/authorize-net"
+    },
+    "yandex": {
+      "type": "http",
+      "url": "https://api.universalmcp.app/mcp/yandex"
+    }
+  }
+}

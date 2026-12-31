@@ -1,4 +1,4 @@
-# Finance & FinTech MCP Servers for ChatGPT, Claude & Gemini (1,685 Software Tools)
+# Finance & FinTech MCP Servers for ChatGPT, Claude & Gemini (1,684 Software Tools)
 
 [![Universal MCP connector](https://glama.ai/mcp/connectors/app.universalmcp/hub/badges/score.svg)](https://glama.ai/mcp/connectors/app.universalmcp/hub)
 [![Official MCP Registry](https://img.shields.io/badge/Official%20MCP%20Registry-app.universalmcp%2Fhub-2563eb)](https://registry.modelcontextprotocol.io/v0.1/servers/app.universalmcp%2Fhub/versions/latest)
@@ -6,7 +6,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://github.com/LancasterAgentic/finance-fintech-mcp-servers/blob/main/LICENSE)
 
 > Universal MCP (by Lancaster Agentic LLC) connects finance & fintech software to ChatGPT, Claude, Gemini, and Copilot so teams can check cash balances, list transactions, review payouts, and audit spend approvals with per-user read-only defaults, optional writes, and zero stored business records.
-Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **1,685 treasury, spend management, payments, banking, lending, and insurance software** over stateless remote Streamable HTTP MCP.
+Connect **ChatGPT, Claude, Gemini, Claude Code, Cursor, VS Code, Windsurf, and AI agents** directly to **1,684 treasury, spend management, payments, banking, lending, and insurance software** over stateless remote Streamable HTTP MCP.
 
 Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087** deduped software tools), **Free for everyday apps · 14-day free trial on ERPs & enterprise systems** (individuals and teams) with view-only defaults, per-user/per-area permissions, and zero stored business records (API keys and OAuth tokens are envelope-encrypted in our vault).
 
@@ -41,7 +41,7 @@ Powered by **[Universal MCP](https://universalmcp.app)** (full catalog: **95,087
 
 ---
 
-## Browse All 1,685 Finance & FinTech MCP Servers (8 Shards)
+## Browse All 1,684 Finance & FinTech MCP Servers (8 Shards)
 
 Every single software tool in this vertical is organized into fast-loading `40-80 KB` Markdown shards linked directly via `/blob/main/stacks/part-*.md` so GitHub and search crawlers index 100% of endpoints without truncation:
 
